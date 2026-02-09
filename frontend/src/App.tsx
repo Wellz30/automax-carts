@@ -1,13 +1,15 @@
 import { Routes, Route, Navigate, Link } from "react-router-dom";
 import CartsList from "./pages/CartsList";
 import CartDetails from "./pages/CartDetails";
+import "./app.css";
 
 export default function App() {
   return (
     <div style={{ maxWidth: 980, margin: "0 auto", padding: 16, fontFamily: "system-ui" }}>
-      <header style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
+      <header>
+        <img src="/logo.svg"/>
         <h2>Automax • Carts</h2>
-        <Link to="/carts">Lista</Link>
+        <button className="linkButton" onClick={() => window.location.reload()}>Listar todos os carrinhos</button>
       </header>
 
       <Routes>

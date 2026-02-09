@@ -1,0 +1,78 @@
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    img {
+        max-height: 100%;
+        max-width: 120px;
+    }
+}
+
+.linkButton {
+    height: 35px;
+    background-color: #ED1846;
+    border: none;
+    border-radius: 12px;
+    text-align: center;
+    text-decoration: none;
+    padding-left: 10px;
+    padding-right: 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.linkButton:hover {
+    background-color: #a8283a;
+    cursor: pointer;
+}
+
+h2 {
+    color: #150648;
+}
+
+.HButton {
+    background-color: #ED1846;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    height: 35px;
+}
+
+.HButton:hover {
+    background-color: #a8283a;
+    cursor: pointer;
+}
+
+.cartsInfo {
+    margin-top: 30px;
+    background-color: #150648;
+    color: white;
+    border-radius: 10px;
+    padding: 30px;
+}
+
+.cartInfo {
+    height: 60px;
+    border-top: 1px solid #ddd;
+}
+
+.HInput{
+    border-color: #150648;
+    border-radius: 12px;
+}
+
+.divFilters{
+    color: white;
+    background-color: #150648;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 20px 0 20px 0;
+}

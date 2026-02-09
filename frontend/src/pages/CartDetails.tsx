@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { fetchCart, type CartDetail } from "../api";
+import "../app.css";
 
 function formatDate(iso: string) {
   const d = new Date(iso);
@@ -32,7 +33,7 @@ export default function CartDetails() {
 
   return (
     <div style={{ marginTop: 16 }}>
-      <Link to="/carts">← voltar</Link>
+      <Link className="linkButton" to="/carts">← Voltar</Link>
 
       {loading && <p style={{ marginTop: 16 }}>Carregando...</p>}
       {error && <p style={{ marginTop: 16, color: "crimson" }}>{error}</p>}
@@ -48,22 +49,24 @@ export default function CartDetails() {
           {data.items.length === 0 ? (
             <p>Sem itens.</p>
           ) : (
-            <table style={{ width: "100%", borderCollapse: "collapse" }}>
-              <thead>
-                <tr>
-                  <th align="left">Product ID</th>
-                  <th align="left">Quantity</th>
-                </tr>
-              </thead>
-              <tbody>
-                {data.items.map((it, idx) => (
-                  <tr key={`${it.productId}-${idx}`} style={{ borderTop: "1px solid #ddd" }}>
-                    <td>{it.productId}</td>
-                    <td>{it.quantity}</td>
+            <div className="cartsInfo">
+              <table style={{ width: "100%", borderCollapse: "collapse" }}>
+                <thead>
+                  <tr>
+                    <th align="left">Product ID</th>
+                    <th align="left">Quantity</th>
                   </tr>
-                ))}
-              </tbody>
-            </table>
+                </thead>
+                <tbody>
+                  {data.items.map((it, idx) => (
+                    <tr className="cartInfo" key={`${it.productId}-${idx}`}>
+                      <td>{it.productId}</td>
+                      <td>{it.quantity}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
           )}
         </div>
       )}
