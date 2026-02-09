@@ -1,0 +1,5 @@
+:root { color-scheme: light; }
+body { margin: 0; }
+a { color: inherit; }
+input, button { padding: 6px 8px; }
+label { display: block; font-size: 12px; margin-bottom: 4px; }

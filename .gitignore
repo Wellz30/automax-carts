@@ -1,0 +1,24 @@
+# deps
+node_modules/
+
+# builds
+dist/
+build/
+
+# env
+.env
+.env.*
+
+# db
+*.db
+*.sqlite
+*.sqlite3
+
+# logs
+*.log
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
